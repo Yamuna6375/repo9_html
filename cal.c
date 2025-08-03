@@ -24,3 +24,6 @@
 
 	     const a = parseFloat(document.getElementById("num1").value);
       const b = parseFloat(document.getElementById("num2").value);
+
+      let res;
+      switch(op) {
