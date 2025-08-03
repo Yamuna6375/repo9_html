@@ -27,3 +27,9 @@
 
       let res;
       switch(op) {
+
+	       case '+': res = a + b; break;
+        case '-': res = a - b; break;
+        case '*': res = a * b; break;
+        case '/': res = b !== 0 ? a / b : "Error"; break;
+      }
