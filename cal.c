@@ -33,3 +33,10 @@
         case '*': res = a * b; break;
         case '/': res = b !== 0 ? a / b : "Error"; break;
       }
+
+       document.getElementById("result").textContent = "Result: " + res;
+    }
+  </script>
+</body>
+</html>
+
