@@ -18,3 +18,6 @@
   <button onclick="calculate('*')">*</button>
   <button onclick="calculate('/')">/</button>
   <p id="result"></p>
+
+   <script>
+    function calculate(op) {
